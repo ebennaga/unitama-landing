@@ -251,37 +251,38 @@ p {
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(16, 30, 56, 0.88) 0%,
-    rgba(20, 38, 72, 0.72) 38%,
-    rgba(40, 62, 120, 0.28) 75%,
-    rgba(60, 80, 140, 0.15) 100%
+    rgba(12, 26, 50, 0.93) 0%,
+    rgba(15, 31, 60, 0.84) 30%,
+    rgba(24, 44, 88, 0.5) 50%,
+    rgba(40, 62, 120, 0.2) 70%,
+    rgba(60, 80, 140, 0.12) 100%
   );
 }
 
 .hero .container {
   position: relative;
-  padding-top: 64px;
-  padding-bottom: 96px;
+  padding-top: 82px;
+  padding-bottom: 78px;
 }
 
 .hero .eyebrow {
   color: var(--teal);
-  font-size: 10px;
-  letter-spacing: 0.22em;
+  font-size: 9.5px;
+  letter-spacing: 0.2em;
 }
 
 .hero h1 {
-  margin-top: 26px;
+  margin-top: 22px;
   font-size: 64px;
   line-height: 1.08;
   font-weight: 700;
   color: #fff;
   letter-spacing: -0.025em;
-  max-width: 560px;
+  max-width: 480px;
 }
 
 .hero-lead {
-  margin-top: 26px;
+  margin-top: 21px;
   font-size: 15px;
   line-height: 1.85;
   color: rgba(255, 255, 255, 0.88);
@@ -289,7 +290,7 @@ p {
 }
 
 .hero-badge {
-  margin-top: 36px;
+  margin-top: 31px;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -307,7 +308,7 @@ p {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: 30px;
+  bottom: 25px;
 }
 
 .hero-foot .container {
@@ -320,9 +321,9 @@ p {
 
 .hero-foot span {
   font-family: var(--font-head);
-  font-size: 9.5px;
+  font-size: 9.3px;
   font-weight: 600;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.17em;
   color: rgba(255, 255, 255, 0.72);
 }
 
