@@ -81,6 +81,9 @@
             <h2 class="section-title">Tell us what you need.</h2>
 
             <form id="contact-form" class="form-fields" novalidate>
+              <!-- filled on submit for the EmailJS template (subject + reply-to) -->
+              <input type="hidden" name="from_name" />
+              <input type="hidden" name="reply_to" />
               <div class="field">
                 <label for="name">Your name</label>
                 <input type="text" id="name" name="name" placeholder="Full name" autocomplete="name" required />
@@ -263,6 +266,8 @@
           }
           // keep the enquiry type visible in the existing EmailJS template
           var msg = form.message.value;
+          form.elements["from_name"].value = form.elements["name"].value;
+          form.elements["reply_to"].value = form.elements["email"].value;
           form.message.value = "[" + form.enquiry.value + "]\n\n" + msg;
           btn.disabled = true;
           status.textContent = "";
