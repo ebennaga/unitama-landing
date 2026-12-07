@@ -84,6 +84,8 @@
               <!-- filled on submit for the EmailJS template (subject + reply-to) -->
               <input type="hidden" name="from_name" />
               <input type="hidden" name="reply_to" />
+              <input type="hidden" name="title" />
+              <input type="hidden" name="time" />
               <div class="field">
                 <label for="name">Your name</label>
                 <input type="text" id="name" name="name" placeholder="Full name" autocomplete="name" required />
@@ -246,12 +248,12 @@
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
     <script src="js/site.js"></script>
     <script>
-      // Contact form -> EmailJS (same service/template as the previous page)
+      // Contact form -> EmailJS ("Contact Us" template: title, name, email, time, message)
       (function () {
         var form = document.getElementById("contact-form");
         var status = document.getElementById("formStatus");
         var btn = form.querySelector("button[type=submit]");
-        if (window.emailjs) emailjs.init("xM9-lUo9MNRvzw5f0");
+        if (window.emailjs) emailjs.init("u470Jip-fGET3rdDK");
 
         function setStatus(text, ok) {
           status.textContent = text;
@@ -268,12 +270,17 @@
           var msg = form.message.value;
           form.elements["from_name"].value = form.elements["name"].value;
           form.elements["reply_to"].value = form.elements["email"].value;
+          form.elements["title"].value = form.enquiry.value;
+          form.elements["time"].value = new Date().toLocaleString("en-GB", {
+            dateStyle: "medium",
+            timeStyle: "short",
+          });
           form.message.value = "[" + form.enquiry.value + "]\n\n" + msg;
           btn.disabled = true;
           status.textContent = "";
 
           emailjs
-            .sendForm("service_v84mxlw", "template_zlx6h7a", form)
+            .sendForm("service_sy909nr", "template_hnrw64b", form)
             .then(
               function () {
                 form.reset();
