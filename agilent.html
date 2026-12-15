@@ -2,614 +2,207 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <title>Unitama Analitika</title>
+    <title>Agilent catalogue — Unitama Analitika</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <meta content="" name="keywords" />
-    <meta content="" name="description" />
+    <meta name="description" content="Bring great science to life. Powerful solutions from sample preparation to data analysis." />
 
-    <!-- Favicon -->
     <link href="img/favicon.ico" rel="icon" />
 
-    <!-- Google Web Fonts -->
+    <!-- Fonts: DM Sans (body) + Manrope (headings) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Roboto:wght@500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Manrope:wght@500;600;700;800&display=swap"
       rel="stylesheet"
     />
 
-    <!-- Icon Font Stylesheet -->
-    <link
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
-      rel="stylesheet"
-    />
-
-    <!-- Libraries Stylesheet -->
-    <link href="lib/animate/animate.min.css" rel="stylesheet" />
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
-
-    <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/bootstrap.min.css" rel="stylesheet" />
-
-    <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/home.css" rel="stylesheet" />
   </head>
 
   <body>
-    <!-- Spinner Start -->
-    <div
-      id="spinner"
-      class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center"
-    >
-      <div
-        class="spinner-grow text-primary"
-        style="width: 3rem; height: 3rem"
-        role="status"
-      >
-        <span class="sr-only">Loading...</span>
-      </div>
-    </div>
-    <!-- Spinner End -->
+    <!-- ================= Header ================= -->
+    <header class="site-header">
+      <div class="container">
+        <a href="index.html" class="brand" aria-label="Unitama home">
+          <img src="img/logo.png" alt="Unitama" />
+        </a>
 
-    <!-- Navbar Start -->
-    <nav
-      class="navbar navbar-expand-lg bg-white navbar-light shadow border-top border-5 border-primary sticky-top p-0"
-    >
-      <a
-        href="index.html"
-        class="navbar-brand bg-primary d-flex align-items-center px-4 px-lg-5"
-      >
-        <img src="img/logo.png" width="45" height="45" alt="" />
-        <h2 class="mb-10 text-black ms-2">Unitama</h2>
-      </a>
-      <button
-        type="button"
-        class="navbar-toggler me-4"
-        data-bs-toggle="collapse"
-        data-bs-target="#navbarCollapse"
-      >
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarCollapse">
-        <div class="navbar-nav ms-auto p-4 p-lg-0">
-          <a href="index.html" class="nav-item nav-link">Home</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+        </button>
 
-          <div class="nav-item dropdown">
-            <a
-              href="#"
-              class="nav-link dropdown-toggle active"
-              data-bs-toggle="dropdown"
-              >Product</a
-            >
-            <div class="dropdown-menu fade-up m-0">
-              <a href="skalar.html" class="dropdown-item">Skalar</a>
-              <a href="agilent.html" class="dropdown-item active">Agilent</a>
-              <a href="licor.html" class="dropdown-item">Licor</a>
-              <a href="hitachi.html" class="dropdown-item">Hitachi</a>
-              <a href="zahner.html" class="dropdown-item">Zahner</a>
-              <a href="spectra.html" class="dropdown-item">Spectra</a>
-              <a href="syrris.html" class="dropdown-item">Syrris</a>
+        <nav class="nav" id="nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About us</a>
+          <div class="nav-dropdown">
+            <button type="button" class="active" aria-expanded="false">
+              Our products
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+            </button>
+            <div class="dropdown-menu">
+              <a href="products.html" class="dropdown-all">
+                All brands
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10" /></svg>
+              </a>
+              <a href="agilent.html">Agilent</a>
+              <a href="skalar.html">Skalar</a>
+              <a href="licor.html">LI-COR</a>
+              <a href="syrris.html">Syrris</a>
+              <a href="spectra.html">Applied Spectra</a>
             </div>
           </div>
-          <a href="contact.html" class="nav-item nav-link">Contact</a>
-        </div>
-        <h4 class="m-0 pe-lg-5 d-none d-lg-block">
-          <i class="fa fa-headphones text-primary me-3"></i>021-53660641/42
-        </h4>
-      </div>
-    </nav>
-    <!-- Navbar End -->
-
-    <!-- Page Header Start -->
-    <!-- <div class="container-fluid page-header py-5" style="margin-bottom: 6rem">
-      <div class="container py-5">
-        <h1 class="display-3 text-white mb-3 animated slideInDown">Features</h1>
-        <nav aria-label="breadcrumb animated slideInDown">
-          <ol class="breadcrumb">
-            <li class="breadcrumb-item">
-              <a class="text-white" href="#">Home</a>
-            </li>
-            <li class="breadcrumb-item">
-              <a class="text-white" href="#">Pages</a>
-            </li>
-            <li class="breadcrumb-item text-white active" aria-current="page">
-              Features
-            </li>
-          </ol>
+          <a href="contact.html">Contact us</a>
         </nav>
       </div>
-    </div> -->
-    <!-- Page Header End -->
+    </header>
 
-    <!-- Fact Start -->
-    <!-- <div class="container-xxl py-5">
-      <div class="container py-5">
-        <div class="row g-5">
-          <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-            <h6 class="text-secondary text-uppercase mb-3">Some Facts</h6>
-            <h1 class="mb-5">#1 Place To Manage All Of Your Shipments</h1>
-            <p class="mb-5">
-              Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu
-              diam amet diam et eos. Clita erat ipsum et lorem et sit, sed stet
-              lorem sit clita duo justo magna dolore erat amet
-            </p>
-            <div class="d-flex align-items-center">
-              <i
-                class="fa fa-headphones fa-2x flex-shrink-0 bg-primary p-3 text-white"
-              ></i>
-              <div class="ps-4">
-                <h6>Call for any query!</h6>
-                <h3 class="text-primary m-0">+012 345 6789</h3>
-              </div>
+    <main>
+      <!-- ================= Catalogue head ================= -->
+      <header class="catalog-head">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="products.html">Our products</a>
+            <span>/</span>
+            <span aria-current="page">Agilent</span>
+          </nav>
+          <div class="catalog-hero">
+            <div>
+              <span class="eyebrow">Analytical instruments</span>
+              <h1>Agilent</h1>
+              <p>Bring great science to life. Powerful solutions from sample preparation to data analysis.</p>
+              <span class="catalog-count">8 instruments in this catalogue</span>
             </div>
-          </div>
-          <div class="col-lg-6">
-            <div class="row g-4 align-items-center">
-              <div class="col-sm-6">
-                <div
-                  class="bg-primary p-4 mb-4 wow fadeIn"
-                  data-wow-delay="0.3s"
-                >
-                  <i class="fa fa-users fa-2x text-white mb-3"></i>
-                  <h2 class="text-white mb-2" data-toggle="counter-up">1234</h2>
-                  <p class="text-white mb-0">Happy Clients</p>
-                </div>
-                <div class="bg-secondary p-4 wow fadeIn" data-wow-delay="0.5s">
-                  <i class="fa fa-ship fa-2x text-white mb-3"></i>
-                  <h2 class="text-white mb-2" data-toggle="counter-up">1234</h2>
-                  <p class="text-white mb-0">Complete Shipments</p>
-                </div>
-              </div>
-              <div class="col-sm-6">
-                <div class="bg-success p-4 wow fadeIn" data-wow-delay="0.7s">
-                  <i class="fa fa-star fa-2x text-white mb-3"></i>
-                  <h2 class="text-white mb-2" data-toggle="counter-up">1234</h2>
-                  <p class="text-white mb-0">Customer Reviews</p>
-                </div>
-              </div>
-            </div>
+            <div class="catalog-visual"><img src="img/agilent.png" alt="Agilent" /></div>
           </div>
         </div>
-      </div>
-    </div> -->
-    <!-- Fact End -->
+      </header>
 
-    <!-- Feature Start -->
-    <div class="container-xxl py-5">
-      <div class="container py-5">
-        <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
-          <h1 class="mb-5">Agilent</h1>
-        </div>
-        <div class="row g-4">
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-            <a href="flameatomicdetail.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/flameatomic.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">
-                Flame Atomic Absorption Instruments (240FS & 280FS)
-              </h5>
+      <!-- ================= Product range ================= -->
+      <section class="catalog-range">
+        <div class="container">
+          <div class="products-head">
+            <div>
+              <span class="eyebrow">Product range</span>
+              <h2 class="section-title">Explore Agilent</h2>
             </div>
+            <p>Browse instruments and open a product page for full specifications and information.</p>
+          </div>
+          <div class="catalog-grid">
+            <a class="catalog-card" href="flameatomicdetail.html">
+              <div class="catalog-media"><img src="img/detail1.jpg" alt="240FS &amp; 280FS Flame Atomic Absorption Instruments" loading="lazy" /></div>
+              <div class="catalog-body">
+                <span class="eyebrow">Analytical instruments</span>
+                <h3>240FS &amp; 280FS Flame Atomic Absorption Instruments</h3>
+                <p>The Agilent 240FS AA is a Fast Sequential atomic absorption spectrometer that can double sample throughout and dramatically reduce running costs. Able to handle multi-element suites with ease, the Agilent 240FS AA system is ideal for environmental, food, and agriculture labs. The 240FS AA features automatic lamp selection, programmable gas box, and D2 background correction.</p>
+                <span class="catalog-link">View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+              </div>
             </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-              <a href="graphitedetail.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/graphite2.png" alt="" />
+            <a class="catalog-card" href="graphitedetail.html">
+              <div class="catalog-media"><img src="img/detail3.jpg" alt="240Z &amp; 280Z Graphite Furnace Atomic Absorption Instruments" loading="lazy" /></div>
+              <div class="catalog-body">
+                <span class="eyebrow">Analytical instruments</span>
+                <h3>240Z &amp; 280Z Graphite Furnace Atomic Absorption Instruments</h3>
+                <p>The Agilent 240Z AA is a sensitive and accurate graphite furnace AA spectrometer. Its design uses the Zeeman background technique proven to provide high correction accuracy with optimized geometry to give the best detection limits. The Agilent 240Z AA has 4 lamp positions to suit most routine food, environmental and pharmaceutical applications analysis requiring the very best performance</p>
+                <span class="catalog-link">View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
               </div>
-              <h5 class="mb-0 text-center">
-                Graphite FurnaceAtomic Absorption Instruments (240Z & 280Z)
-              </h5>
-
-            </div>
-              </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-              <a href="atomicabsorption.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/flame2.png" alt="" />
-              </div>
-              <br />
-              <h5 class="mb-0 text-center">
-                Flame Atomic Absorption Instruments (AA 55B)
-              </h5>
-            </div>
-              </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-              <a href="furnance.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/flame3.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">
-                Flame & Graphite Furnace Duo Instruments
-              </h5>
-            </div>
-              </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="icp-oes.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/instrument.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">
-                ICP-OES Instruments (5800 & 5900)
-              </h5>
-
-            </div>
             </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="icp-ms.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/instrument1.png" alt="" />
+            <a class="catalog-card" href="icp-oes.html">
+              <div class="catalog-media"><img src="img/detail8.jpg" alt="5800 &amp; 5900 ICP-OES Instruments" loading="lazy" /></div>
+              <div class="catalog-body">
+                <span class="eyebrow">Analytical instruments</span>
+                <h3>5800 &amp; 5900 ICP-OES Instruments</h3>
+                <p>The Agilent 5800 ICP-OES is an ICP OES spectrometer, or optical emission spectrometer, designed for busy labs looking to reclaim wasted time. This smart ICP, with its ecosystem of embedded sensors, algorithms and diagnostics can identify problems before they happen, maximizing uptime and minimizing the number of samples you need to remeasure.</p>
+                <span class="catalog-link">View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
               </div>
-              <h5 class="mb-0 text-center">ICP-MS Instruments (7850 & 7900)</h5>
-            </div>
             </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="8900triple.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/8900.png" alt="" />
+            <a class="catalog-card" href="icp-ms.html">
+              <div class="catalog-media"><img src="img/detail10.jpg" alt="7850 &amp; 7900 ICP-MS Instruments" loading="lazy" /></div>
+              <div class="catalog-body">
+                <span class="eyebrow">Analytical instruments</span>
+                <h3>7850 &amp; 7900 ICP-MS Instruments</h3>
+                <p>Free your ICP-MS analysis from common time traps with the Agilent 7850 ICP mass spectrometer. It’s the smart way to reduce wasted time so busy staff can focus on tasks that deliver value. The 7850 ICP-MS is an ICP mass spectrometer that can handle samples with up to 25% solids, reducing the dilution time trap. The instrument features a helium mode collision cell and half mass correction that remove both polyatomic and doubly charged ion interferences, making method development simpler and addressing a common cause of time-wasting sample remeasurement.</p>
+                <span class="catalog-link">View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
               </div>
-              <h5 class="mb-0 text-center">8900 Triple Quadrupole ICP-MS</h5>
-            </div>
             </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="microwave.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/microwave.png" alt="" />
+            <a class="catalog-card" href="8900triple.html">
+              <div class="catalog-media"><img src="img/detail12.jpg" alt="8900 Triple Quadrupole ICP-MS" loading="lazy" /></div>
+              <div class="catalog-body">
+                <span class="eyebrow">Analytical instruments</span>
+                <h3>8900 Triple Quadrupole ICP-MS</h3>
+                <p>The Agilent 8900 triple quadrupole ICP-MS (ICP-QQQ) is the world’s most successful and widely used tandem ICP mass spectrometer. Available in a range of configurations to cover applications from routine contract analysis to advanced research and high-purity materials analysis, the Agilent 8900 ICP-QQQ redefines ICP-MS performance, delivering results you can trust.</p>
+                <span class="catalog-link">View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
               </div>
-              <h5 class="mb-0 text-center">
-                Microwave Plasma Atomic Emission Spectroscopy (MP-AES) 4210
-              </h5>
-            </div>
             </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="carry3500.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img
-                  class="img-fluid text-center"
-                  src="img/carry500.png"
-                  alt=""
-                />
+            <a class="catalog-card" href="carry3500.html">
+              <div class="catalog-media"><img src="img/detail15.jpg" alt="Cary 3500 UV-Vis Spectrophotometer" loading="lazy" /></div>
+              <div class="catalog-body">
+                <span class="eyebrow">Analytical instruments</span>
+                <h3>Cary 3500 UV-Vis Spectrophotometer</h3>
+                <p>The Cary 3500 Compact UV-Vis is a double beam spectrophotometer featuring new and unique measurement capabilities that can be deployed in regulated environments. The system performs ambient and temperature-controlled experiments with air-cooled Peltier temperature control, and it accurately analyzes low volume samples—providing in-depth analysis by collecting up to 250 data points per second. The xenon flash lamp—complete with 10-year replacement warranty (for Cary 3500 instruments purchased from Agilent or participating partners)—eliminates the daily warm-up time and drastically reduces the frequency and cost of lamp replacement.</p>
+                <span class="catalog-link">View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
               </div>
-              <h5 class="mb-0 text-center">
-                Cary 3500 UV-Vis Spectrophotometer
-              </h5>
-            </div>
             </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="carry60.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/carry600.png" alt="" />
+            <a class="catalog-card" href="carryeclipse.html">
+              <div class="catalog-media"><img src="img/detail27.jpg" alt="Cary Eclipse Fluorescence Spectrometer" loading="lazy" /></div>
+              <div class="catalog-body">
+                <span class="eyebrow">Analytical instruments</span>
+                <h3>Cary Eclipse Fluorescence Spectrometer</h3>
+                <p>The Agilent Cary Eclipse fluorescence spectrometer is sensitive, accurate, and flexible. Ideal for use as a routine fluorometer, the Cary Eclipse can easily be switched between fluorescence, phosphorescence, chemiluminescence, and bioluminescence measurements. Additional flexibility can be achieved through various accessories, including temperature control and solid sample handling, automatic polarizers, and a microplate reader for high sample throughput.</p>
+                <span class="catalog-link">View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
               </div>
-              <h5 class="mb-0 text-center">Cary 60 UV-Vis Spectrophotometer</h5>
-            </div>
             </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="carry4000.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/carry4000.png" alt="" />
+            <a class="catalog-card" href="carry630.html">
+              <div class="catalog-media"><img src="img/detail29.jpg" alt="Cary 630 FTIR Spectrometer" loading="lazy" /></div>
+              <div class="catalog-body">
+                <span class="eyebrow">Analytical instruments</span>
+                <h3>Cary 630 FTIR Spectrometer</h3>
+                <p>The Agilent Cary 630 FTIR spectrometer is a flexible benchtop FTIR instrument offering high performance and extraordinary ease-of-use in an ultra-compact design. It is engineered with the user in focus and provides simple, intuitive workflows to deliver meaningful answers in routine FTIR spectrometer analysis and cutting-edge research.</p>
+                <span class="catalog-link">View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
               </div>
-              <h5 class="mb-0 text-center">
-                Cary 4000 UV-Vis Spectrophotometer
-              </h5>
-            </div>
-            </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="carry5000.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/carry5000.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">
-                Cary 5000 UV-Vis-NIR Spectrophotometer
-              </h5>
-            </div>
-            </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="carry6000i.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/carry6000.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">
-                Cary 6000i UV-Vis-NIR Spectrophotometer
-              </h5>
-            </div>
-            </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="carry700.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/carry7000.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">
-                Cary 7000 Universal Measurement Spectrophotometer (UMS)
-              </h5>
-            </div>
-            </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="carryeclipse.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/cary1.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">
-                Cary Eclipse Fluorescence Spectrometer
-              </h5>
-            </div>
-            </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="carry630.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/carry630.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">Cary 630 FTIR Spectrometer</h5>
-            </div>
-            </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="5500series.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/5500series.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">
-                5500 Series Compact FTIR Spectrometer
-              </h5>
-            </div>
-            </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="4300hand.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/4300h.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">4300 Handheld FTIR Spectrometer</h5>
-            </div>
-            </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="4500series.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/4500series.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">
-                4500 Series Portable FTIR Spectrometer
-              </h5>
-            </div>
-            </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="8700ldir.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/8700series.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">
-                8700 LDIR Chemical Imaging System
-              </h5>
-            </div>
-            </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="vayahand.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/vaya.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">
-                Vaya Handheld Raman Spectrometer for Raw Material Identification
-              </h5>
-            </div>
-            </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="rapidraw.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/rapid.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">
-                RapID Raw Material ID Verification System
-              </h5>
-            </div>
-            </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="trs100.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/trs.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">
-                TRS100 Quantitative Pharmaceutical Analysis System
-              </h5>
-            </div>
-            </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="resolove.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/resolve.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">Resolve Handheld Spectrometer</h5>
-            </div>
-            </a>
-          </div>
-
-        </div>
-        <div class="row justify-content-center mt-4">
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="cobalt.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/cobalt.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">Cobalt Insight100 Series</h5>
-            </div>
-            </a>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <a href="insight200.html">
-            <div class="team-item p-4 border rounded">
-              <div class="overflow-hidden mb-4 text-center">
-                <img class="img-fluid" src="img/insight.png" alt="" />
-              </div>
-              <h5 class="mb-0 text-center">
-                Insight200M Liquid Explosive Detection System
-              </h5>
-            </div>
             </a>
           </div>
         </div>
-      </div>
-    </div>
-    <!-- Feature End -->
+      </section>
 
-    <!-- Footer Start -->
-    <div
-      class="container-fluid bg-dark text-light footer pt-5 wow fadeIn"
-      data-wow-delay="0.1s"
-      style="margin-top: 6rem"
-    >
-      <div class="container py-5">
-        <div class="row g-5">
-          <div class="col-lg-3 col-md-6">
-            <h4 class="text-light mb-4">Address</h4>
-            <p class="mb-2">
-              <i class="fa fa-map-marker-alt me-3"></i>Jl. Panjang No. 37C Kebon
-              Jeruk, Jakarta 11530
-            </p>
-            <p class="mb-2">
-              <i class="fa fa-map-marker-alt me-3"></i>Ruko Puri Mas A2 No.12,
-              Jl I Gusti Ngurah Rai, Gunung Anyar Surabaya, Jawa Timur 60294
-            </p>
-            <p class="mb-2">
-              <i class="fa fa-phone-alt me-3"></i>021-53660641/42
-            </p>
-            <p class="mb-2">
-              <i class="fa fa-envelope me-3"></i>unitama@unitamaanalitika.co.id
-            </p>
-            <div class="d-flex pt-2">
-              <a
-                class="btn btn-outline-light btn-social"
-                href="https://www.instagram.com/unitamaanalitikaperkasa/"
-                ><i class="fab fa-instagram"></i
-              ></a>
-              <a
-                class="btn btn-outline-light btn-social"
-                href="https://web.facebook.com/Unitama2020/?_rdc=1&_rdr"
-                ><i class="fab fa-facebook-f"></i
-              ></a>
-              <a
-                class="btn btn-outline-light btn-social"
-                href="https://www.youtube.com/channel/UC1HC9jB-B8iHtVXSiUMktrw"
-                ><i class="fab fa-youtube"></i
-              ></a>
-              <a
-                class="btn btn-outline-light btn-social"
-                href="https://www.linkedin.com/company/ptunitamaanalitikaperkasa/"
-                ><i class="fab fa-linkedin-in"></i
-              ></a>
-            </div>
+      <!-- ================= CTA ================= -->
+      <section class="cta cta--catalogue">
+        <div class="container">
+          <div>
+            <span class="eyebrow">Your partner in science</span>
+            <h2>Need help choosing?</h2>
+            <p>Talk with our team about the right Agilent instrument for your application.</p>
           </div>
-          <div class="col-lg-3 col-md-6">
-            <h4 class="text-light mb-4">Product</h4>
-            <a class="btn btn-link" href="skalar.html">Skalar</a>
-            <a class="btn btn-link" href="agilent.html">Agilent</a>
-            <a class="btn btn-link" href="licor.html">Licor</a>
-            <a class="btn btn-link" href="hitachi.html">Hitachi</a>
-            <a class="btn btn-link" href="zahner.html">Zahner</a>
-            <a class="btn btn-link" href="spectra.html">Spectra</a>
-            <a class="btn btn-link" href="syrris.html">Syrris</a>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="contact.html">
+              Contact our team
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10" /></svg>
+            </a>
           </div>
-          <!-- <div class="col-lg-3 col-md-6">
-            <h4 class="text-light mb-4">Product</h4>
-            <a class="btn btn-link" href="zahner.html">Zahner</a>
-            <a class="btn btn-link" href="spectra.html">Spectra</a>
-            <a class="btn btn-link" href="syrris.html">Syrris</a>
-          </div> -->
-          <!-- <div class="col-lg-3 col-md-6">
-          <h4 class="text-light mb-4">Newsletter</h4>
-          <p>Dolor amet sit justo amet elitr clita ipsum elitr est.</p>
-          <div class="position-relative mx-auto" style="max-width: 400px">
-            <input
-              class="form-control border-0 w-100 py-3 ps-4 pe-5"
-              type="text"
-              placeholder="Your email"
-            />
-            <button
-              type="button"
-              class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2"
-            >
-              SignUp
-            </button>
-          </div>
-        </div> -->
         </div>
-      </div>
+      </section>
+    </main>
+
+    <!-- ================= Footer ================= -->
+    <footer class="site-footer footer-compact">
       <div class="container">
-        <div class="copyright">
-          <div class="row">
-            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-              &copy; <a class="border-bottom" href="#">Unitama Analitika</a>,
-              All Right Reserved.
-            </div>
+        <div class="footer-top">
+          <div class="footer-brand">
+            <img src="img/logo.png" alt="Unitama" />
+            <p>Precision instruments. Trusted expertise.</p>
           </div>
+          <nav class="footer-nav" aria-label="Footer">
+            <a href="products.html">Our products</a>
+            <a href="contact.html">Contact us</a>
+            <a class="small" href="mailto:unitama@unitamaanalitika.co.id">unitama@unitamaanalitika.co.id</a>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span id="year">2026</span> PT Unitama Analitika Perkasa. All rights reserved.</span>
+          <a class="footer-back" href="products.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6" /></svg> Back to all products</a>
         </div>
       </div>
-    </div>
-    <!-- Footer End -->
+    </footer>
 
-    <!-- Back to Top -->
-    <a
-      href="#"
-      class="btn btn-lg btn-primary btn-lg-square rounded-0 back-to-top"
-      ><i class="bi bi-arrow-up"></i
-    ></a>
-
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/wow/wow.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/counterup/counterup.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-
-    <!-- Template Javascript -->
-    <script src="js/main.js"></script>
+    <script src="js/site.js"></script>
   </body>
 </html>
